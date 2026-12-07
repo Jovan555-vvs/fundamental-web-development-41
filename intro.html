@@ -1,0 +1,24 @@
+
+<script>
+    const angka1 = Number(prompt('Masukkan angka pertama:'));
+    const operator = prompt('Masukkan operator (+, -, *, /):');
+    const angka2 = Number(prompt('Masukkan angka kedua:'));
+
+    let hasil;
+
+    if (operator === '+') {
+        hasil = angka1 + angka2;
+    } else if (operator === '-') {
+        hasil = angka1 - angka2;
+    } else if (operator === '*') {
+        hasil = angka1 * angka2;
+    } else if (operator === '/') {
+        hasil = angka1 / angka2;
+    } else {
+        alert('Operator tidak valid!');
+    }
+
+    if (hasil !== undefined) {
+        alert(`Hasil: ${hasil}`);
+    }
+</script>
